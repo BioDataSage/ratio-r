@@ -190,7 +190,7 @@ ls -lh data/gapminder_data.csv
 ```
 
 ``` output
--rw-r--r-- 1 root root 80K Dec 22 19:02 data/gapminder_data.csv
+-rw-r--r-- 1 root root 80K Dec 22 20:17 data/gapminder_data.csv
 ```
 
 The file size is 80K.
